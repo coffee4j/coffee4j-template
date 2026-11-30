@@ -1,26 +1,26 @@
-package de.rwth.swc.coffee4j.example.advanced;
+package io.github.coffee4j.example.advanced;
 
-import de.rwth.swc.coffee4j.algorithmic.constraint.MinimalForbiddenTuplesChecker;
-import de.rwth.swc.coffee4j.engine.configuration.model.InputParameterModel;
-import de.rwth.swc.coffee4j.junit.engine.annotation.CombinatorialTest;
-import de.rwth.swc.coffee4j.junit.engine.annotation.parameter.parameter.InputParameter;
-import de.rwth.swc.coffee4j.junit.engine.result.DefaultResultWrapper;
-import de.rwth.swc.coffee4j.junit.engine.result.ExecutionResult;
-import de.rwth.swc.coffee4j.junit.engine.result.ResultValidator;
-import de.rwth.swc.coffee4j.junit.engine.annotation.configuration.classification.EnableClassification;
-import de.rwth.swc.coffee4j.junit.engine.annotation.configuration.constraintgenerator.interleaving.EnableInterleavingConstraintGeneration;
-import de.rwth.swc.coffee4j.junit.engine.annotation.configuration.interleaving.EnableInterleavingGeneration;
-import de.rwth.swc.coffee4j.algorithmic.classification.IsolatingClassificationStrategy;
-import de.rwth.swc.coffee4j.engine.configuration.execution.InterleavingExecutionConfiguration;
-import de.rwth.swc.coffee4j.algorithmic.interleaving.feedback.DefaultFeedbackCheckingStrategy;
-import de.rwth.swc.coffee4j.algorithmic.interleaving.generator.aetg.AetgStrategy;
-import de.rwth.swc.coffee4j.algorithmic.interleaving.identification.trt.TupleRelationshipStrategy;
-import de.rwth.swc.coffee4j.algorithmic.interleaving.manager.DefaultGeneratingInterleavingManager;
-import de.rwth.swc.coffee4j.algorithmic.interleaving.manager.DefaultInterleavingManager;
-import de.rwth.swc.coffee4j.engine.process.report.interleaving.LoggingInterleavingExecutionReporterForGenerationJava;
+import io.github.coffee4j.algorithmic.constraint.MinimalForbiddenTuplesChecker;
+import io.github.coffee4j.engine.configuration.model.InputParameterModel;
+import io.github.coffee4j.junit.engine.annotation.CombinatorialTest;
+import io.github.coffee4j.junit.engine.annotation.parameter.parameter.InputParameter;
+import io.github.coffee4j.junit.engine.result.DefaultResultWrapper;
+import io.github.coffee4j.junit.engine.result.ExecutionResult;
+import io.github.coffee4j.junit.engine.result.ResultValidator;
+import io.github.coffee4j.junit.engine.annotation.configuration.classification.EnableClassification;
+import io.github.coffee4j.junit.engine.annotation.configuration.constraintgenerator.interleaving.EnableInterleavingConstraintGeneration;
+import io.github.coffee4j.junit.engine.annotation.configuration.interleaving.EnableInterleavingGeneration;
+import io.github.coffee4j.algorithmic.classification.IsolatingClassificationStrategy;
+import io.github.coffee4j.engine.configuration.execution.InterleavingExecutionConfiguration;
+import io.github.coffee4j.algorithmic.interleaving.feedback.DefaultFeedbackCheckingStrategy;
+import io.github.coffee4j.algorithmic.interleaving.generator.aetg.AetgStrategy;
+import io.github.coffee4j.algorithmic.interleaving.identification.trt.TupleRelationshipStrategy;
+import io.github.coffee4j.algorithmic.interleaving.manager.DefaultGeneratingInterleavingManager;
+import io.github.coffee4j.algorithmic.interleaving.manager.DefaultInterleavingManager;
+import io.github.coffee4j.engine.process.report.interleaving.LoggingInterleavingExecutionReporterForGenerationJava;
 
-import static de.rwth.swc.coffee4j.engine.configuration.model.InputParameterModel.inputParameterModel;
-import static de.rwth.swc.coffee4j.engine.configuration.model.Parameter.parameter;
+import static io.github.coffee4j.engine.configuration.model.InputParameterModel.inputParameterModel;
+import static io.github.coffee4j.engine.configuration.model.Parameter.parameter;
 
 public class GeneratingHelloWorldTest {
 
