@@ -1,21 +1,21 @@
-package de.rwth.swc.coffee4j.example.advanced;
+package io.github.coffee4j.example.advanced;
 
-import de.rwth.swc.coffee4j.algorithmic.sequential.generator.ipog.Ipog;
-import de.rwth.swc.coffee4j.algorithmic.sequential.generator.ipogneg.algorithm.IpogNeg;
-import de.rwth.swc.coffee4j.algorithmic.util.Preconditions;
-import de.rwth.swc.coffee4j.engine.configuration.model.Combination;
-import de.rwth.swc.coffee4j.engine.configuration.model.InputParameterModel;
-import de.rwth.swc.coffee4j.junit.engine.annotation.CombinatorialTest;
-import de.rwth.swc.coffee4j.junit.engine.annotation.configuration.sequential.characterization.EnableFaultCharacterization;
-import de.rwth.swc.coffee4j.junit.engine.annotation.configuration.sequential.generation.EnableGeneration;
-import de.rwth.swc.coffee4j.junit.engine.annotation.parameter.combination.InputCombination;
-import de.rwth.swc.coffee4j.junit.engine.annotation.parameter.parameter.InputParameter;
+import io.github.coffee4j.algorithmic.sequential.generator.ipog.Ipog;
+import io.github.coffee4j.algorithmic.sequential.generator.ipogneg.algorithm.IpogNeg;
+import io.github.coffee4j.algorithmic.util.Preconditions;
+import io.github.coffee4j.engine.configuration.model.Combination;
+import io.github.coffee4j.engine.configuration.model.InputParameterModel;
+import io.github.coffee4j.junit.engine.annotation.CombinatorialTest;
+import io.github.coffee4j.junit.engine.annotation.configuration.sequential.characterization.EnableFaultCharacterization;
+import io.github.coffee4j.junit.engine.annotation.configuration.sequential.generation.EnableGeneration;
+import io.github.coffee4j.junit.engine.annotation.parameter.combination.InputCombination;
+import io.github.coffee4j.junit.engine.annotation.parameter.parameter.InputParameter;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-import static de.rwth.swc.coffee4j.engine.configuration.model.InputParameterModel.inputParameterModel;
-import static de.rwth.swc.coffee4j.engine.configuration.model.Parameter.parameter;
-import static de.rwth.swc.coffee4j.engine.configuration.model.constraints.ConstraintBuilder.constrain;
+import static io.github.coffee4j.engine.configuration.model.InputParameterModel.inputParameterModel;
+import static io.github.coffee4j.engine.configuration.model.Parameter.parameter;
+import static io.github.coffee4j.engine.configuration.model.constraints.ConstraintBuilder.constrain;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class HelloWorldWithTestOracleTest {

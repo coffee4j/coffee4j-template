@@ -1,14 +1,14 @@
-package de.rwth.swc.coffee4j.example.simple;
+package io.github.coffee4j.example.simple;
 
-import static de.rwth.swc.coffee4j.engine.configuration.model.InputParameterModel.inputParameterModel;
-import static de.rwth.swc.coffee4j.engine.configuration.model.Parameter.parameter;
-import static de.rwth.swc.coffee4j.engine.configuration.model.constraints.ConstraintBuilder.constrain;
+import static io.github.coffee4j.engine.configuration.model.InputParameterModel.inputParameterModel;
+import static io.github.coffee4j.engine.configuration.model.Parameter.parameter;
+import static io.github.coffee4j.engine.configuration.model.constraints.ConstraintBuilder.constrain;
 
-import de.rwth.swc.coffee4j.algorithmic.sequential.generator.ipog.Ipog;
-import de.rwth.swc.coffee4j.engine.configuration.model.InputParameterModel;
-import de.rwth.swc.coffee4j.junit.engine.annotation.CombinatorialTest;
-import de.rwth.swc.coffee4j.junit.engine.annotation.configuration.sequential.generation.EnableGeneration;
-import de.rwth.swc.coffee4j.junit.engine.annotation.parameter.parameter.InputParameter;
+import io.github.coffee4j.algorithmic.sequential.generator.ipog.Ipog;
+import io.github.coffee4j.engine.configuration.model.InputParameterModel;
+import io.github.coffee4j.junit.engine.annotation.CombinatorialTest;
+import io.github.coffee4j.junit.engine.annotation.configuration.sequential.generation.EnableGeneration;
+import io.github.coffee4j.junit.engine.annotation.parameter.parameter.InputParameter;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

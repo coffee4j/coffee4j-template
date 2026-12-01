@@ -1,17 +1,17 @@
-package de.rwth.swc.coffee4j.example.advanced;
+package io.github.coffee4j.example.advanced;
 
-import de.rwth.swc.coffee4j.algorithmic.constraint.DiagnosticConstraintCheckerFactory;
-import de.rwth.swc.coffee4j.algorithmic.sequential.generator.ipogneg.algorithm.IpogNeg;
-import de.rwth.swc.coffee4j.engine.configuration.model.InputParameterModel;
-import de.rwth.swc.coffee4j.junit.engine.annotation.CombinatorialTest;
-import de.rwth.swc.coffee4j.junit.engine.annotation.configuration.diagnosis.EnableConflictDetection;
-import de.rwth.swc.coffee4j.junit.engine.annotation.configuration.sequential.generation.EnableGeneration;
-import de.rwth.swc.coffee4j.junit.engine.annotation.configuration.sequential.generation.configuration.ConfigureIpogNeg;
-import de.rwth.swc.coffee4j.junit.engine.annotation.parameter.parameter.InputParameter;
+import io.github.coffee4j.algorithmic.constraint.DiagnosticConstraintCheckerFactory;
+import io.github.coffee4j.algorithmic.sequential.generator.ipogneg.algorithm.IpogNeg;
+import io.github.coffee4j.engine.configuration.model.InputParameterModel;
+import io.github.coffee4j.junit.engine.annotation.CombinatorialTest;
+import io.github.coffee4j.junit.engine.annotation.configuration.diagnosis.EnableConflictDetection;
+import io.github.coffee4j.junit.engine.annotation.configuration.sequential.generation.EnableGeneration;
+import io.github.coffee4j.junit.engine.annotation.configuration.sequential.generation.configuration.ConfigureIpogNeg;
+import io.github.coffee4j.junit.engine.annotation.parameter.parameter.InputParameter;
 
-import static de.rwth.swc.coffee4j.engine.configuration.model.InputParameterModel.inputParameterModel;
-import static de.rwth.swc.coffee4j.engine.configuration.model.Parameter.parameter;
-import static de.rwth.swc.coffee4j.engine.configuration.model.constraints.ConstraintBuilder.constrain;
+import static io.github.coffee4j.engine.configuration.model.InputParameterModel.inputParameterModel;
+import static io.github.coffee4j.engine.configuration.model.Parameter.parameter;
+import static io.github.coffee4j.engine.configuration.model.constraints.ConstraintBuilder.constrain;
 
 public class OverConstrainedExampleTest {
 
